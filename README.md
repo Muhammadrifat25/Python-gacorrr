@@ -41,3 +41,5 @@ db_manager.py (Baca & Simpan File JSON)
    │
    ▼
 data.json (Penyimpanan Permanen)
+link pengumpulan vidio
+https://drive.google.com/file/d/1WoWUZQxxMzo262lQQFRCSJbmaOSYFg1a/view?usp=sharing
