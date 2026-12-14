@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "nama_pekerjaan": "Staff Admun",
+        "perusahaan": "PT Maju Jaya",
+        "lokasi": "Bandung",
+        "jenis": "Penuh Waktu",
+        "gaji": 4500000,
+        "persyaratan": "Minimal SMA/SMK",
+        "status": "Proses"
+    }
+]
